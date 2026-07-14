@@ -1,0 +1,10 @@
+{
+  "name": "dispel-cloud-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-from-casevault.mjs ../casevault",
+    "check": "node scripts/check-site.mjs"
+  }
+}
